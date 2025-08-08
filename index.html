@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family Budget Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div id="pie-chart-div">
+        <canvas id="pie-chart"></canvas>
+    </div>
+    <div id="sidebar">
+        <div id="top-section">
+            <h2>Add New Item</h2>
+            <label for="date-input">Select Date:</label>
+            <input type="date" id="date-input">
+            <label for="category-input">Category:</label>
+            <input list="category-options" id="category-input" placeholder="Type or select...">
+            <datalist id="category-options"></datalist>
+            <label for="group-input">Group/Name:</label>
+            <input list="group-options" id="group-input" placeholder="e.g., groceries, rent...">
+            <datalist id="group-options"></datalist>
+            <label for="price-input">Price (₡ or $):</label>
+            <input type="text" id="price-input" placeholder="e.g., 5000, 100$, 2500">
+            <small style="color: #ccc; font-size: 12px;">Enter colones without $, dollars with $ (e.g., 100$). Multiple values separated by commas.</small>
+            <button id="add-button">Add</button>
+        </div>
+        <div id="bottom-section">
+            <h2>Statistics:</h2>
+            <label for="start-date">Start Date:</label>
+            <input type="date" id="start-date">
+            <label for="end-date">End Date:</label>
+            <input type="date" id="end-date">
+            <label id="total-label">Total: $0.00</label>
+            <div id="file-ops-buttons">
+                <button id="import-button">Import</button>
+                <button id="export-button">Export</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
